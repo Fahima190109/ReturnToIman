@@ -1,0 +1,20 @@
+.container {
+  max-width: 600px;
+  margin: 4rem auto;
+  padding: 0 1rem;
+  font-family: system-ui, sans-serif;
+}
+
+.status {
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+}
+
+.status.loading { background: #eef2f7; color: #334; }
+.status.ok { background: #e6f6ea; color: #14532d; }
+.status.error { background: #fdecec; color: #7f1d1d; }
+
+.hint {
+  color: #667;
+  font-size: 0.875rem;
+}
