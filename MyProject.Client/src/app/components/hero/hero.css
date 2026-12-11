@@ -1,0 +1,47 @@
+.hero {
+  min-height: 420px;
+  display: flex;
+  align-items: center;
+  padding: 0 60px;
+  color: #fff;
+  background:
+    linear-gradient(90deg, rgba(10, 40, 25, 0.85), rgba(10, 40, 25, 0.2)),
+    linear-gradient(135deg, #2f6b45, #8fb36a);
+}
+
+.hero-content h1 {
+  font-size: 56px;
+  margin: 0 0 16px;
+  font-family: Georgia, serif;
+}
+
+.hero-content p {
+  font-size: 26px;
+  line-height: 1.4;
+  margin: 0 0 28px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 16px;
+}
+
+.btn-primary {
+  background: #1f8a4c;
+  color: #fff;
+  border: none;
+  padding: 12px 26px;
+  border-radius: 10px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.btn-outline {
+  background: transparent;
+  color: #fff;
+  border: 1px solid #fff;
+  padding: 12px 26px;
+  border-radius: 10px;
+  font-size: 15px;
+  cursor: pointer;
+}

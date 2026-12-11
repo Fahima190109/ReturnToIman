@@ -1,0 +1,15 @@
+<section class="categories">
+  <div class="header">
+    <h2>Popular Categories</h2>
+    <a href="#">View All →</a>
+  </div>
+
+  <div class="grid">
+    @for (cat of categories; track cat.name) {
+      <div class="card">
+        <div class="icon">{{ cat.icon }}</div>
+        <p>{{ cat.name }}</p>
+      </div>
+    }
+  </div>
+</section>
